@@ -26,6 +26,9 @@ The film asks the talk's question and leaves the answer for Friday.
   speaker's name and one line about him.
 - **End card (8 bars).** The mark, the community, the title, the speaker,
   the day, the hour in three zones and how to come, held to the last frame.
+  The community's name carries the Optimization4All mark, the organiser's own
+  symbol from optimization4all.com (`assets/o4a-mark.pam`, `src/o4a.rs`),
+  used only to name the event.
 
 The soundtrack is written for the film (`src/audio/song.rs`): A minor,
 harmonic at the dominant, one part per part of the picture. Its lead motif

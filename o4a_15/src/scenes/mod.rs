@@ -26,6 +26,7 @@ pub struct Demo {
     footage: Footage,
     glances: glances::Labels,
     rain: rain::Rain,
+    o4a: crate::o4a::Mark,
     masks: Vec<(char, demofx::font::Mask)>,
     /// Distance the stars have flown by each 60th of a second.
     travel: Vec<f32>,
@@ -38,6 +39,7 @@ impl Demo {
             footage,
             glances: glances::Labels::new(),
             rain: rain::Rain::new(),
+            o4a: crate::o4a::Mark::load(),
             masks: Vec::new(),
             travel: travel_table(),
         }
@@ -53,7 +55,7 @@ impl Demo {
             Part::Rain => rain::draw(f, &self.rain, n, t),
             Part::Question => question::draw(f, &self.rain, n, t, travel),
             Part::Who => who::draw(f, n, t, travel),
-            Part::Card => card::draw(f, n, t, travel),
+            Part::Card => card::draw(f, &self.o4a, n, t, travel),
         };
         self.cards.draw(f, t, 1.0);
         demofx::logo::corner(f, t, logo);

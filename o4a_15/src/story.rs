@@ -20,6 +20,12 @@ const CARD: (f32, f32) = span(Part::Card);
 /// End-card texts stay up past the last frame: the film ends on them.
 const HOLD: f32 = DURATION + 1.0;
 
+/// The community's name, shifted right of centre: the Optimization4All
+/// mark stands to its left (scenes/card.rs), and the two centre together.
+pub const COMMUNITY: Place = Place::new(124, 248, 1796, 20, 36);
+/// When the community's name comes in.
+pub const COMMUNITY_AT: f32 = CARD.0 + 0.3;
+
 /// The talk as Optimization4All announces it (abstract.md).
 pub const TITLE: &str =
     "How to solve any planning problem in Rust,\nwith SolverForge and AI Agents";
@@ -76,12 +82,12 @@ pub static CARDS: [CardSpec; 12] = [
         Place::new(0, 520, 1920, 26, 48),
     ),
     card(
-        CARD.0 + 0.3,
+        COMMUNITY_AT,
         HOLD,
         "OPTIMIZATION4ALL COMMUNITY CONNECT",
         "decrypt",
         GREEN,
-        Place::new(0, 248, 1920, 20, 36),
+        COMMUNITY,
     ),
     card(
         CARD.0 + 0.8,

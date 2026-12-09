@@ -1,6 +1,7 @@
 mod audio;
 mod footage;
 mod gfx;
+mod o4a;
 mod post;
 mod scenes;
 mod story;
