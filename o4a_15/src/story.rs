@@ -22,7 +22,7 @@ const HOLD: f32 = DURATION + 1.0;
 
 /// The community's name, shifted right of centre: the Optimization4All
 /// mark stands to its left (scenes/card.rs), and the two centre together.
-pub const COMMUNITY: Place = Place::new(124, 248, 1796, 20, 36);
+pub const COMMUNITY: Place = Place::new(124, 62, 1796, 20, 36);
 /// When the community's name comes in.
 pub const COMMUNITY_AT: f32 = CARD.0 + 0.3;
 
